@@ -1,0 +1,376 @@
+:root {
+
+    --primary: #6d3d93;
+    --secondary: #1fa2b2;
+    --accent: #982cf2;
+    --gray: #7c849c;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Segoe UI, sans-serif;
+}
+
+
+
+.navbar {
+
+    background: rgba(17, 17, 17, .85);
+
+    backdrop-filter: blur(10px);
+
+    transition: .4s;
+}
+
+.logo {
+    width: 50px;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.nav-link {
+
+    position: relative;
+    transition: .3s;
+}
+
+.nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0%;
+    height: 2px;
+
+    background: var(--secondary);
+
+    transition: .3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+
+
+.hero {
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(135deg,
+            var(--primary),
+            var(--accent));
+
+    color: white;
+}
+
+.hero-title {
+
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.caption {
+
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+
+.hero-img {
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, .25);
+
+    transition: .4s;
+}
+
+.hero-img:hover {
+
+    transform: scale(1.05);
+}
+
+
+
+.btn-custom {
+
+    background: var(--secondary);
+    color: white;
+
+    border-radius: 50px;
+
+    padding: 14px 30px;
+
+    transition: .3s;
+}
+
+.btn-custom:hover {
+
+    background: var(--accent);
+
+    color: white;
+
+    transform: translateY(-5px);
+}
+
+
+
+.section-title {
+
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.icon {
+
+    font-size: 3rem;
+
+    color: var(--accent);
+
+    margin-bottom: 15px;
+}
+
+.service-card {
+
+    border: none;
+
+    border-radius: 20px;
+
+    transition: .4s;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, .08);
+}
+
+.service-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, .15);
+}
+
+
+
+.gallery-img {
+
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    transition: .4s;
+}
+
+.gallery-img:hover {
+
+    transform: scale(1.08);
+}
+
+
+
+.contact-form {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+
+    padding: 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 12px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    outline: none;
+
+    border-color: var(--secondary);
+}
+
+
+
+footer {
+
+    background: #111;
+
+    color: white;
+
+    padding: 30px;
+}
+
+.cursor,
+.cursor-follower {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 99999;
+    border-radius: 50%;
+}
+
+.cursor {
+    width: 12px;
+    height: 12px;
+    background: #1fa2b2;
+}
+
+.cursor-follower {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #982cf2;
+}
+
+.contact-section {
+
+    padding: 120px 20px;
+
+    background:
+        linear-gradient(135deg,
+            #0f172a,
+            #111827);
+}
+
+.contact-card {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 25px;
+
+    padding: 50px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, .25);
+}
+
+.contact-info h2 {
+
+    color: white;
+
+    font-size: 2.5rem;
+
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+
+    color: #cbd5e1;
+
+    margin-bottom: 30px;
+}
+
+.contact-item {
+
+    color: white;
+
+    margin-bottom: 15px;
+
+    font-size: 1.1rem;
+}
+
+/* Inputs */
+
+.contact-form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+
+    padding: 18px 20px;
+
+    border-radius: 15px;
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+    background: rgba(255, 255, 255, .05);
+
+    color: white;
+
+    transition: .3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    outline: none;
+
+    border-color: #1fa2b2;
+
+    box-shadow:
+        0 0 20px rgba(31, 162, 178, .25);
+}
+
+.btn-contact {
+
+    background:
+        linear-gradient(135deg,
+            #1fa2b2,
+            #982cf2);
+
+    color: white;
+
+    border: none;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    font-weight: 600;
+
+    transition: .4s;
+}
+
+.btn-contact:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 30px rgba(152, 44, 242, .3);
+}
